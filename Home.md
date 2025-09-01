@@ -74,3 +74,6 @@ app.get('/about',(req, res) => {
 });
 
 ```
+Palvelimen voi käynnistää komennolla `node app.js` ja sammuttaa konsolista `ctrl`+ `c`. Jos koodiin tehdään runsaasti muutoksia käynnistäminen ja sammuttaminen muuttuu vaivalloiseksi. `Nodemon` on työkalu, joka mahdollistaa sivujen päivittymisen aina, kun pääohjelman `app.js` muutokset tallennetaan. Nodemon asennetaan yleensä ns. globaalisti, jolloin se toimii kaikissa paikallisissa repositorioissa. Asennus tehdään komennolla `npm install -g nodemon`. Jos Visual Studio Code ilmoittaa, ettei komentoa löydy, syynä on se, että ohjelma puuttuu Windowsin `PATH`-määrityksestä. Asennuksen polku selviää seuraavalla komennolla: `npm config get prefix`. Komennon tuloste kertoo, minne nodemon on asennettu. Tämä lisätään koneen ympäristömuuttujiin.
+
+<img width="618" height="587" alt="image" src="https://github.com/user-attachments/assets/4d5342ca-5b6b-49e0-a340-817284b1b746" />
